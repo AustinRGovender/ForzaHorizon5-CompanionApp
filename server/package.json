@@ -1,0 +1,12 @@
+{
+  "name": "fh5-telemetry-server",
+  "version": "1.0.0",
+  "description": "UDP-to-WebSocket bridge for Forza Horizon 5 telemetry",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
